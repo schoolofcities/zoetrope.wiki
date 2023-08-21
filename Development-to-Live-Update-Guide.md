@@ -1,5 +1,3 @@
-# Development to Live Update Guide
-
 ## How to push changes to live web app
 In the following sections, you can find the instructions to several tasks that may be necessary to push changes to the live web app. Currently, this is all done in the PythonAnywhere bash console. 
 
