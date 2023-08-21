@@ -1,3 +1,3 @@
-Welcome to the zoetrope wiki!
+Welcome to the Zoetrope Wiki!
 
 Please use the side menu to navigate.
