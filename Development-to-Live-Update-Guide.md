@@ -1,6 +1,10 @@
 ## How to push changes to live web app
 In the following sections, you can find the instructions to several tasks that may be necessary to push changes to the live web app. Currently, this is all done in the PythonAnywhere bash console. 
 
+### Navigate to the directory before any further configuration
+`ls`
+`cd zoetrope`
+
 ### To change the source repository for PythonAnywhere to a different Github repository
 `git remote set-url origin https://github.com/schoolofcities/zoetrope.git`
 
@@ -26,4 +30,7 @@ OR if need specific pull from origin:
 `git pull origin --rebase`
 
 ### To update static files like js and css and added images, in the PythonAnywhere base console:
+`python manage.py collectstatic`
+
+If updating the static files does not work in the base console, update them in the virtual environment console (link on PythonAnywhere Web tab):
 `python manage.py collectstatic`
